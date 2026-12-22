@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meo Cafe | Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/png" href="../images/meo logo tran.png">
+</head>
+
+<body>
+    <!-- TOP NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="logo-area">
+            <img src="../images/meo logo tran.png" alt="Meo Cafe logo">
+            <span>MEO CAFE</span>
+        </div>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">HOME</a>
+            <a href="#" id="menuLink">MENU</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="reservation.html">RESERVATION</a>
+            <a href="contact.html" class="active">CONTACT</a>
+        </div>
+    </nav>
+
+    <!-- CONTACT PAGE CONTENT -->
+    <main class="main-content">
+        <section class="contact-page">
+
+            <!-- Hero -->
+            <div class="contact-hero">
+                <h1>CONTACT US</h1>
+                <h3>WE'D LOVE TO HEAR FROM YOU</h3>
+                <p>Have a question, feedback or just want to say hi? Reach out — we're always happy to help.</p>
+            </div>
+
+            <div class="contact-layout">
+
+                <!-- Left: contact info cards -->
+                <div class="contact-info">
+
+                    <div class="contact-card">
+                        <i class="fas fa-map-pin"></i>
+                        <h3>Visit Us</h3>
+                        <p>Link Road, Mumbai,<br>Maharashtra - 400085</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <i class="fas fa-phone-alt"></i>
+                        <h3>Call Us</h3>
+                        <p><a href="tel:+917856848689">+91 78568 48689</a></p>
+                    </div>
+
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email Us</h3>
+                        <p><a href="mailto:hello@meocafe.com">hello@meocafe.com</a></p>
+                    </div>
+
+                    <div class="contact-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Opening Hours</h3>
+                        <p><strong>Mon – Fri:</strong> 7:00 AM – 7:00 PM<br>
+                           <strong>Sat – Sun:</strong> 8:00 AM – 8:00 PM</p>
+                    </div>
+
+                    <div class="contact-social">
+                        <h4>Follow Us</h4>
+                        <div class="contact-social-icons">
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right: contact form -->
+                <div class="contact-form-box">
+                    <h2>Send a Message</h2>
+
+                    <form id="contactForm">
+
+                        <div class="contact-field">
+                            <label for="cName">Full Name</label>
+                            <input type="text" id="cName" placeholder="Your name" required>
+                        </div>
+
+                        <div class="contact-field">
+                            <label for="cEmail">Email</label>
+                            <input type="email" id="cEmail" placeholder="you@example.com" required>
+                        </div>
+
+                        <div class="contact-field">
+                            <label for="cPhone">Phone (optional)</label>
+                            <input type="tel" id="cPhone" placeholder="+91 98765 43210">
+                        </div>
+
+                        <div class="contact-field">
+                            <label for="cSubject">Subject</label>
+                            <input type="text" id="cSubject" placeholder="What's this about?" required>
+                        </div>
+
+                        <div class="contact-field">
+                            <label for="cMessage">Message</label>
+                            <textarea id="cMessage" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="contact-submit-btn">Send Message</button>
+
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Map placeholder / CTA -->
+            <div class="contact-cta">
+                <h2>Come Visit Us!</h2>
+                <p>Freshly brewed coffee, homemade pastries &amp; cozy moments — we can't wait to welcome you.</p>
+                <a href="reservation.html" class="btn">Reserve a Table →</a>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col footer-brand">
+                <h3>MEO CAFE</h3>
+                <p>Freshly brewed coffee, homemade pastries & cozy moments. Come for the coffee, stay for the memories.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reservation.html">Reservation</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Customer Care</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+917856848689">+91 78568 48689</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:hello@meocafe.com">hello@meocafe.com</a></li>
+                    <li><i class="fas fa-map-pin"></i> Link Road, Mumbai, Maharashtra - 400085</li>
+                    <li><i class="fas fa-clock"></i> Mon–Fri: 7am–7pm · Sat–Sun: 8am–8pm</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Meo Cafe · Brewed with love · All rights reserved</p>
+        </div>
+    </footer>
+
+       <script>
+        // navbar toggle
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+
+        // contact form submit
+        const contactForm = document.getElementById('contactForm');
+
+        let confirmOverlay = null;
+
+        function showConfirmation(details) {
+            if (confirmOverlay) confirmOverlay.remove();
+
+            confirmOverlay = document.createElement('div');
+            confirmOverlay.className = 'confirm-overlay';
+            confirmOverlay.innerHTML = `
+                <div class="confirm-box">
+                    <button class="confirm-close" aria-label="Close">&times;</button>
+                    <div class="confirm-icon"><i class="fas fa-paper-plane"></i></div>
+                    <h2>Message Sent!</h2>
+                    <p class="confirm-sub">Thank you for reaching out to MEO Cafe. Here's what we received:</p>
+
+                    <div class="confirm-details">
+                        <div class="confirm-row"><span>Name</span><strong>${details.name}</strong></div>
+                        <div class="confirm-row"><span>Email</span><strong>${details.email}</strong></div>
+                        ${details.phone ? `<div class="confirm-row"><span>Phone</span><strong>${details.phone}</strong></div>` : ''}
+                        <div class="confirm-row"><span>Subject</span><strong>${details.subject}</strong></div>
+                        <div class="confirm-row"><span>Message</span><strong>${details.message}</strong></div>
+                    </div>
+
+                    <p class="confirm-note">We'll get back to you as soon as possible. Thank you for choosing MEO Cafe!</p>
+                    <button class="confirm-ok">Great, Thanks!</button>
+                </div>
+            `;
+            document.body.appendChild(confirmOverlay);
+
+            const closeBtn = confirmOverlay.querySelector('.confirm-close');
+            const okBtn = confirmOverlay.querySelector('.confirm-ok');
+            closeBtn.addEventListener('click', () => confirmOverlay.remove());
+            okBtn.addEventListener('click', () => confirmOverlay.remove());
+            confirmOverlay.addEventListener('click', (e) => {
+                if (e.target === confirmOverlay) confirmOverlay.remove();
+            });
+        }
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById('cName').value.trim();
+            const email = document.getElementById('cEmail').value.trim();
+            const phone = document.getElementById('cPhone').value.trim();
+            const subject = document.getElementById('cSubject').value.trim();
+            const message = document.getElementById('cMessage').value.trim();
+
+            if (!name || !email || !subject || !message) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+
+            showConfirmation({ name, email, phone, subject, message });
+
+            contactForm.reset();
+        });
+    </script>
+    <script src="menu.js"></script>
+</body>
+
+</html>

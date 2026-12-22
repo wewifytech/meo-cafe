@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meo Cafe | Gallery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/png" href="../images/meo logo tran.png">
+</head>
+
+<body>
+    <!-- TOP NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="logo-area">
+            <img src="../images/meo logo tran.png" alt="Meo Cafe logo">
+            <span>MEO CAFE</span>
+        </div>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">HOME</a>
+            <a href="#" id="menuLink">MENU</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="gallery.html" class="active">GALLERY</a>
+            <a href="reservation.html">RESERVATION</a>
+            <a href="contact.html">CONTACT</a>
+        </div>
+    </nav>
+
+    <!-- GALLERY PAGE CONTENT -->
+    <main class="main-content">
+        <section class="gallery-page">
+
+            <!-- Hero -->
+            <div class="gallery-hero">
+                <h1>OUR GALLERY</h1>
+                <h3>MOMENTS AT MEO CAFE</h3>
+                <p>A glimpse into the cozy corners, freshly brewed cups and delicious bites that make MEO Cafe special.</p>
+            </div>
+
+            <!-- Gallery grid -->
+            <div class="gallery-grid">
+
+                <div class="gallery-item">
+                    <img src="../images/meo cafe coffee.png" alt="MEO Cafe coffee">
+                    <div class="gallery-caption">Freshly Brewed Coffee</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="../images/Warm MEO Cafe Cappuccino .png" alt="Warm Cappuccino">
+                    <div class="gallery-caption">Warm Cappuccino</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="../images/Decadent MEO Cafe Brownies.png" alt="Decadent Brownies">
+                    <div class="gallery-caption">Decadent Brownies</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="../images/Warm MEO Cafe Iced Latte.png" alt="Iced Latte">
+                    <div class="gallery-caption">Iced Latte</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="../images/Reserved Moments at MEO Cafe.png" alt="Reserved Moments">
+                    <div class="gallery-caption">Reserved Moments</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="../images/slide1.jpg" alt="Cafe Ambience">
+                    <div class="gallery-caption">Cozy Ambience</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="../images/meo logo tran.png" alt="Meo Cafe Logo">
+                    <div class="gallery-caption">Our Brand</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="../images/meo cafe coffee.png" alt="Coffee Time">
+                    <div class="gallery-caption">Coffee Time</div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="../images/Warm MEO Cafe Cappuccino .png" alt="Cappuccino Art">
+                    <div class="gallery-caption">Cappuccino Art</div>
+                </div>
+
+            </div>
+
+            <!-- CTA -->
+            <div class="gallery-cta">
+                <h2>Come Visit Us!</h2>
+                <p>Experience these moments in person — freshly brewed, beautifully served.</p>
+                <a href="reservation.html" class="btn">Reserve a Table →</a>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col footer-brand">
+                <h3>MEO CAFE</h3>
+                <p>Freshly brewed coffee, homemade pastries & cozy moments. Come for the coffee, stay for the memories.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reservation.html">Reservation</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Customer Care</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+917856848689">+91 78568 48689</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:hello@meocafe.com">hello@meocafe.com</a></li>
+                    <li><i class="fas fa-map-pin"></i> Link Road, Mumbai, Maharashtra - 400085</li>
+                    <li><i class="fas fa-clock"></i> Mon–Fri: 7am–7pm · Sat–Sun: 8am–8pm</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Meo Cafe · Brewed with love · All rights reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+    </script>
+    <script src="menu.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meo Cafe | Reservation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/png" href="../images/meo logo tran.png">
+</head>
+
+<body>
+    <!-- TOP NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="logo-area">
+            <img src="../images/meo logo tran.png" alt="Meo Cafe logo">
+            <span>MEO CAFE</span>
+        </div>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">HOME</a>
+            <a href="#" id="menuLink">MENU</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="reservation.html" class="active">RESERVATION</a>
+            <a href="contact.html">CONTACT</a>
+        </div>
+    </nav>
+
+    <!-- RESERVATION PAGE CONTENT -->
+    <main class="main-content">
+        <section class="reservation-page">
+
+            <!-- Hero -->
+            <div class="reservation-hero">
+                <h1>RESERVE YOUR TABLE</h1>
+                <h3>MAKE BEAUTIFUL MEMORIES</h3>
+                <p>Book your table at MEO Cafe and enjoy delicious food, freshly brewed coffee and wonderful moments.</p>
+            </div>
+
+            <div class="reservation-layout">
+
+                <!-- Left: form -->
+                <div class="reservation-form-box">
+                    <h2>Book a Table</h2>
+
+                    <form id="reservationForm">
+
+                        <div class="res-field">
+                            <label for="resName">Full Name</label>
+                            <input type="text" id="resName" placeholder="Your name" required>
+                        </div>
+
+                        <div class="res-field">
+                            <label for="resPhone">Phone Number</label>
+                            <input type="tel" id="resPhone" placeholder="+91 98765 43210" required>
+                        </div>
+
+                        <div class="res-field">
+                            <label for="resEmail">Email</label>
+                            <input type="email" id="resEmail" placeholder="you@example.com">
+                        </div>
+
+                        <div class="res-row">
+                            <div class="res-field">
+                                <label for="resDate">Date</label>
+                                <input type="date" id="resDate" required>
+                            </div>
+                            <div class="res-field">
+                                <label for="resTime">Time</label>
+                                <input type="time" id="resTime" required>
+                            </div>
+                        </div>
+
+                        <div class="res-field">
+                            <label for="resGuests">Number of Guests</label>
+                            <select id="resGuests" required>
+                                <option value="">Select guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7+">7+ Guests</option>
+                            </select>
+                        </div>
+
+                        <div class="res-field">
+                            <label for="resNotes">Special Requests (optional)</label>
+                            <textarea id="resNotes" rows="3" placeholder="Window seat, birthday, etc."></textarea>
+                        </div>
+
+                        <button type="submit" class="res-submit-btn">Reserve Now</button>
+
+                    </form>
+
+                    <p class="res-note">
+                        <i class="fas fa-info-circle"></i>
+                        Table availability is subject to confirmation. We'll call you to confirm.
+                    </p>
+                </div>
+
+                <!-- Right: info + image -->
+                <div class="reservation-info">
+
+                    <div class="res-info-card">
+                        <img src="../images/Reserved Moments at MEO Cafe.png" alt="Reserved Moments at MEO Cafe">
+                    </div>
+
+                    <div class="res-info-card res-guidelines">
+                        <h3>Reservation Guidelines</h3>
+                        <ol>
+                            <li>Please book your table in advance.</li>
+                            <li>Provide the correct name and contact number while booking.</li>
+                            <li>Mention the correct number of guests.</li>
+                            <li>Please arrive on time for your reservation.</li>
+                            <li>Inform us in advance if you need to cancel or change your booking.</li>
+                            <li>Table availability is subject to confirmation.</li>
+                            <li>Special seating requests are subject to availability.</li>
+                        </ol>
+                    </div>
+
+                    <div class="res-info-card res-hours">
+                        <h3><i class="fas fa-clock"></i> Opening Hours</h3>
+                        <p><strong>Mon – Fri:</strong> 7:00 AM – 7:00 PM</p>
+                        <p><strong>Sat – Sun:</strong> 8:00 AM – 8:00 PM</p>
+                        <p class="res-thanks"><em>Thank you for choosing MEO Cafe!</em></p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col footer-brand">
+                <h3>MEO CAFE</h3>
+                <p>Freshly brewed coffee, homemade pastries & cozy moments. Come for the coffee, stay for the memories.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reservation.html">Reservation</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Customer Care</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+917856848689">+91 78568 48689</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:hello@meocafe.com">hello@meocafe.com</a></li>
+                    <li><i class="fas fa-map-pin"></i> Link Road, Mumbai, Maharashtra - 400085</li>
+                    <li><i class="fas fa-clock"></i> Mon–Fri: 7am–7pm · Sat–Sun: 8am–8pm</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Meo Cafe · Brewed with love · All rights reserved</p>
+        </div>
+    </footer>
+
+        <script>
+        // navbar toggle
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+
+        // reservation form submit
+        const reservationForm = document.getElementById('reservationForm');
+
+        // confirmation popup
+        let confirmOverlay = null;
+
+        function showConfirmation(details) {
+            if (confirmOverlay) confirmOverlay.remove();
+
+            confirmOverlay = document.createElement('div');
+            confirmOverlay.className = 'confirm-overlay';
+            confirmOverlay.innerHTML = `
+                <div class="confirm-box">
+                    <button class="confirm-close" aria-label="Close">&times;</button>
+                    <div class="confirm-icon"><i class="fas fa-check-circle"></i></div>
+                    <h2>Reservation Confirmed!</h2>
+                    <p class="confirm-sub">Your table is booked. Here are your details:</p>
+
+                    <div class="confirm-details">
+                        <div class="confirm-row"><span>Table No.</span><strong>${details.tableNo}</strong></div>
+                        <div class="confirm-row"><span>Name</span><strong>${details.name}</strong></div>
+                        <div class="confirm-row"><span>Phone</span><strong>${details.phone}</strong></div>
+                        ${details.email ? `<div class="confirm-row"><span>Email</span><strong>${details.email}</strong></div>` : ''}
+                        <div class="confirm-row"><span>Date</span><strong>${details.date}</strong></div>
+                        <div class="confirm-row"><span>Time</span><strong>${details.time}</strong></div>
+                        <div class="confirm-row"><span>Guests</span><strong>${details.guests}</strong></div>
+                        ${details.notes ? `<div class="confirm-row"><span>Requests</span><strong>${details.notes}</strong></div>` : ''}
+                    </div>
+
+                    <p class="confirm-note">Please arrive on time. We'll call you to confirm shortly.</p>
+                    <button class="confirm-ok">Great, Thanks!</button>
+                </div>
+            `;
+            document.body.appendChild(confirmOverlay);
+
+            const closeBtn = confirmOverlay.querySelector('.confirm-close');
+            const okBtn = confirmOverlay.querySelector('.confirm-ok');
+            closeBtn.addEventListener('click', () => confirmOverlay.remove());
+            okBtn.addEventListener('click', () => confirmOverlay.remove());
+            confirmOverlay.addEventListener('click', (e) => {
+                if (e.target === confirmOverlay) confirmOverlay.remove();
+            });
+        }
+
+        // generate a table number (demo logic)
+        function generateTableNo(guests) {
+            const n = parseInt(guests, 10) || 2;
+            if (n <= 4) {
+                return 'T-' + (Math.floor(Math.random() * 10) + 1);
+            }
+            return 'T-' + (Math.floor(Math.random() * 10) + 11);
+        }
+
+        reservationForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById('resName').value.trim();
+            const phone = document.getElementById('resPhone').value.trim();
+            const email = document.getElementById('resEmail').value.trim();
+            const date = document.getElementById('resDate').value;
+            const time = document.getElementById('resTime').value;
+            const guests = document.getElementById('resGuests').value;
+            const notes = document.getElementById('resNotes').value.trim();
+
+            if (!name || !phone || !date || !time || !guests) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+
+            const tableNo = generateTableNo(guests);
+
+            showConfirmation({
+                tableNo,
+                name,
+                phone,
+                email,
+                date,
+                time,
+                guests,
+                notes
+            });
+
+            reservationForm.reset();
+        });
+    </script>
+    
+    <script src="menu.js"></script>
+</body>
+
+</html>
